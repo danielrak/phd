@@ -1,0 +1,9 @@
+# objets R et archives : ils peuvent contenir des donnees individuelles
+*.rda
+*.rds
+*.RData
+*.zip
+*.rar
+.Rhistory
+.Rproj.user/
+INSTRUCTIONS_depot_phd.txt
